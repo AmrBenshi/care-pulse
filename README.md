@@ -1,36 +1,72 @@
-This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# CarePulse
+
+A healthcare appointment-management web application built with Next.js and Appwrite. This project demonstrates patient-facing workflows, administrative interfaces, and backend service integration.
+
+[Developer Portfolio](https://amr-benshi.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/amrbenshi)
+
+## Features
+
+- Patient registration and appointment workflows
+- Administrative appointment-management interface
+- Form handling and schema validation
+- Appwrite-backed patient and appointment actions
+- Error monitoring integration with Sentry
+
+## Tech Stack
+
+Next.js 14 · React 18 · TypeScript · Tailwind CSS · Appwrite · React Hook Form · Zod · Sentry
+
+## Project Structure
+
+- `app/` — patient and admin routes, layouts, and pages
+- `components/` — reusable UI and forms
+- `lib/actions/` — patient and appointment server actions
+- `types/` and `constants/` — shared definitions and configuration
 
 ## Getting Started
 
-First, run the development server:
+Install Node.js and npm using a version compatible with the project's dependencies.
 
 ```bash
+git clone https://github.com/AmrBenshi/care-pulse.git
+cd care-pulse
+npm ci
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000 (or the URL printed by the development server).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Environment configuration
 
-This project uses [`next/font`](https://nextjs.org/docs/basic-features/font-optimization) to automatically optimize and load Inter, a custom Google Font.
+Create a local `.env.local` file and configure an Appwrite project with the appropriate database, collections, and storage bucket. The Appwrite configuration references these variable names:
 
-## Learn More
+```dotenv
+NEXT_PUBLIC_ENDPOINT=
+PROJECT_ID=
+API_KEY=
+DATABASE_ID=
+PATIENT_COLLECTION_ID=
+DOCTOR_COLLECTION_ID=
+APPOINTMENT_COLLECTION_ID=
+NEXT_PUBLIC_BUCKET_ID=
+```
 
-To learn more about Next.js, take a look at the following resources:
+These are empty placeholders, not working credentials. Keep server credentials private and never commit your environment file. Configure any additional services required by your deployment.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Production build
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js/) - your feedback and contributions are welcome!
+```bash
+npm run build
+```
 
-## Deploy on Vercel
+## Project Status and Limitations
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+This is a portfolio/learning project, not a certified clinical system. Use synthetic patient data only. Production use requires security, privacy, dependency, and compliance review.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+The setup commands describe the repository's configured scripts; compatibility with current runtime versions and successful execution should be verified locally.
+
+## Author
+
+Maintained in the portfolio of **Amr Benshi** — Software Engineer / Full Stack Developer.
+
+[GitHub](https://github.com/AmrBenshi) · [Portfolio](https://amr-benshi.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/amrbenshi)
